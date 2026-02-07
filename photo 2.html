@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Triveni Photography</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto&display=swap" rel="stylesheet">
+
+    <!-- Animate.css for animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: #1e1e2f;
+            color: #fff;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3em;
+            margin-bottom: 10px;
+            animation: fadeInDown 2s ease-in-out;
+        }
+
+        header p {
+            font-size: 1.2em;
+            margin-bottom: 5px;
+        }
+
+        header a {
+            color: #ff4c60;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.1em;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff4c60;
+            transform: scale(1.1);
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            padding: 30px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 10px;
+            transition: transform 0.4s, box-shadow 0.4s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        /* Package Section */
+        .packages {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .package-card {
+            background: #fff;
+            padding: 30px 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            transition: transform 0.4s, box-shadow 0.4s;
+        }
+
+        .package-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 25px rgba(0,0,0,0.3);
+        }
+
+        .package-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+
+        .package-card p {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #ff4c60;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1e1e2f;
+            color: #fff;
+        }
+
+        .insta-link {
+            color: #ff4c60;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Animations */
+        .animate__fadeInUp {
+            --animate-duration: 2s;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="animate__animated animate__fadeInDown">Triveni Photography</h1>
+        <p>Call/WhatsApp: <a href="tel:8983355215">8983355215</a></p>
+        <p>Follow on Instagram: <a class="insta-link" href="https://instagram.com/yourinstaID" target="_blank">@yourinstaID</a></p>
+    </header>
+
+    <nav>
+        <a href="#gallery">Gallery</a>
+        <a href="#packages">Packages</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="gallery" class="gallery animate__animated animate__fadeInUp">
+        <img src="https://source.unsplash.com/400x400/?photography,nature" alt="Gallery Image 1">
+        <img src="https://source.unsplash.com/400x400/?photography,portrait" alt="Gallery Image 2">
+        <img src="https://source.unsplash.com/400x400/?photography,landscape" alt="Gallery Image 3">
+        <img src="https://source.unsplash.com/400x400/?photography,street" alt="Gallery Image 4">
+        <img src="https://source.unsplash.com/400x400/?photography,art" alt="Gallery Image 5">
+        <img src="https://source.unsplash.com/400x400/?photography,travel" alt="Gallery Image 6">
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages">
+        <h2 style="text-align:center; margin-bottom:30px;">Our Photography Packages</h2>
+        <div class="packages animate__animated animate__fadeInUp">
+            <div class="package-card">
+                <h3>Basic</h3>
+                <p>₹30,000</p>
+            </div>
+            <div class="package-card">
+                <h3>Standard</h3>
+                <p>₹50,000</p>
+            </div>
+            <div class="package-card">
+                <h3>Premium</h3>
+                <p>₹80,000</p>
+            </div>
+            <div class="package-card">
+                <h3>Deluxe</h3>
+                <p>₹90,000</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" style="padding:50px; text-align:center;">
+        <h2>About Triveni Photography</h2>
+        <p style="max-width: 600px; margin: 20px auto; line-height: 1.6;">
+            Capturing moments that last a lifetime. Triveni Photography specializes in nature, portraits, and artistic photography with a passion for perfection.
+        </p>
+    </section>
+
+    <section id="contact" style="padding:50px; text-align:center; background:#f0f0f0;">
+        <h2>Contact Me</h2>
+        <p>Phone/WhatsApp: <a href="tel:8983355215">8983355215</a></p>
+        <p>Instagram: <a class="insta-link" href="https://instagram.com/yourinstaID" target="_blank">@yourinstaID</a></p>
+        <p>Email: <a href="mailto:triveniphotography@example.com">triveniphotography@example.com</a></p>
+    </section>
+
+    <footer>
+        &copy; 2026 Triveni Photography. All rights reserved.
+    </footer>
+
+</body>
+</html>
